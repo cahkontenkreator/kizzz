@@ -1,0 +1,27 @@
+name: taka
+
+on: workflow dispatch
+
+jobs:
+
+buildi
+
+runs-on: ubuntu-latest
+
+timeout-minutes: 360
+
+steps:
+
+name: Checkout
+
+uses actions/checkout@v
+
+name: Setup trate session
+
+uses: sxscheitt/action-teate@vi
+
+withi
+
+Limit-access-to-actor:
+
+fals
